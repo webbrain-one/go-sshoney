@@ -1,3 +1,5 @@
+
+
 SSHoney
 =======
 
@@ -24,7 +26,7 @@ go get -u github.com/ashmckenzie/sshoney
 Ensure `${GOPATH}/bin` is in your `${PATH}` (so you can run `sshoney` from any directory):
 
 ```shell
-export PATH:${PATH}:${GOPATH}/bin
+export PATH="${PATH}:${GOPATH}/bin"
 ```
 
 Run it and you will be asked to generate a `host.key`:
