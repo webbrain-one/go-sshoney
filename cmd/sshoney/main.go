@@ -4,8 +4,8 @@ import (
 	"log/syslog"
 	"os"
 
-	log "github.com/Sirupsen/logrus"
-	logrus_syslog "github.com/Sirupsen/logrus/hooks/syslog"
+	log "github.com/sirupsen/logrus"
+	logrus_syslog "github.com/sirupsen/logrus/hooks/syslog"
 	"github.com/ashmckenzie/sshoney"
 	"github.com/codegangsta/cli"
 	"github.com/rifflock/lfshook"
